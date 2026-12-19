@@ -1,22 +1,20 @@
-# iOS 26 Liquid Glass Simulator (Android project)
+# iOS 26 Liquid Glass Simulator
 
-This is a visual simulator, not Apple's iOS and not an iOS virtual machine. It does not run iPhone apps or control Android system settings.
+A local visual simulator inspired by iOS 26. It is **not Apple's iOS**, does not run iPhone apps, and does not control Android system settings, calls, or messages. It runs as a normal Android app and requires no root.
 
-## Build the APK using GitHub Actions (phone-friendly)
+## Build an APK with GitHub Actions from a phone
 
-1. Create a GitHub repository and upload the contents of this folder (including the hidden `.github` folder).
-2. Open the repository on GitHub.
-3. Tap **Actions**. If asked, enable workflows.
-4. Choose **Build Android APK** in the left sidebar.
-5. Tap **Run workflow**, then **Run workflow** again.
-6. Wait for the run to finish successfully.
-7. Open the completed run and scroll to **Artifacts**.
-8. Download `iOS26-Liquid-Glass-Simulator-debug-apk`.
-9. Extract the ZIP and install `app-debug.apk` on your Galaxy A23.
+1. Extract this ZIP on your phone.
+2. Open your GitHub repository and upload the **contents** of this folder to the repository root. Include the hidden `.github` folder and its `workflows/build-apk.yml` file.
+3. Commit the upload to the `main` branch.
+4. Open the repository's **Actions** tab. Select **Build Android APK** and tap **Run workflow**. A push to `main` also triggers a build.
+5. When the run completes, open it and download the artifact named `iOS26-Liquid-Glass-Simulator-debug-apk`.
+6. Extract the artifact ZIP and install `app-debug.apk`.
 
-If GitHub shows a workflow permission warning, open Settings > Actions > General and allow actions as appropriate for your repository.
+## Build configuration
 
-## Build locally
-Open this project in Android Studio with Java 17 and Android SDK Platform 35, then run `gradle assembleDebug`.
-
-The app targets Android-compatible devices (minSdk 26), uses a local WebView and does not require root access.
+- Android Gradle Plugin 8.7.3
+- Gradle 8.9
+- Java 17
+- Compile SDK 35
+- Minimum Android API 26
