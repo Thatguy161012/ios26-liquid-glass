@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#dcecff"><title>Liquid Glass</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wallpaper"></div>
+<header><span id="statusTime">9:41</span><span>●●●  ▰</span></header>
+<main id="home" class="screen">
+  <div class="date" id="date">Friday, December 18</div>
+  <div class="clock" id="clock">9:41</div>
+  <div class="search glass" onclick="openApp('Search')">⌕ &nbsp; Search</div>
+  <section class="apps">
+    <button class="app" onclick="openApp('Weather')"><i class="blue">☀</i><small>Weather</small></button>
+    <button class="app" onclick="openApp('Calendar')"><i class="white">18</i><small>Calendar</small></button>
+    <button class="app" onclick="openApp('Photos')"><i class="rainbow">✿</i><small>Photos</small></button>
+    <button class="app" onclick="openApp('Settings')"><i class="silver">⚙</i><small>Settings</small></button>
+    <button class="app" onclick="openApp('Notes')"><i class="yellow">▤</i><small>Notes</small></button>
+    <button class="app" onclick="openApp('Clock')"><i class="dark">◷</i><small>Clock</small></button>
+    <button class="app" onclick="openApp('Music')"><i class="pink">♫</i><small>Music</small></button>
+    <button class="app" onclick="openApp('Messages')"><i class="green">●</i><small>Messages</small></button>
+  </section>
+  <nav class="dock glass">
+    <button onclick="openApp('Phone')">☎</button><button onclick="openApp('Messages')">●</button><button onclick="openApp('Browser')">◉</button><button onclick="openApp('Music')">♫</button>
+  </nav>
+</main>
+<section id="appView" class="appview hidden">
+  <div class="appbar"><button onclick="closeApp()">‹ Home</button><b id="appTitle">Settings</b><span></span></div>
+  <div id="appContent" class="glass content"></div>
+</section>
+<div id="control" class="control hidden">
+  <div class="cc-top"><div class="cc-grid glass"><button>✈<small>Airplane</small></button><button>◉<small>Wi-Fi</small></button><button>ᛒ<small>Bluetooth</small></button><button>◐<small>Focus</small></button></div>
+  <div class="cc-grid glass"><button>◖<small>Brightness</small></button><button>♫<small>Sound</small></button></div></div>
+  <div class="cc-bottom glass"><button onclick="openApp('Music')">♫ Now Playing</button><button onclick="closeControl()">Done</button></div>
+</div>
+<div class="hint">Swipe down for Control Centre · Tap an app</div>
+<script src="app.js"></script>
+</body></html>
